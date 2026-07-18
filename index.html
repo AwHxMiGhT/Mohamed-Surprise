@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Special Day ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <main class="container">
+
+
+        <!-- LOGIN PAGE -->
+
+        <section id="login-page" class="page active">
+
+            <div class="card">
+
+                <h1>
+                    Welcome ❤️
+                </h1>
+
+
+                <p>
+                    Enter your username and password
+                </p>
+
+
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Username"
+                >
+
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Password"
+                >
+
+
+                <button
+                    id="login-btn"
+                    class="main-btn"
+                >
+                    LOGIN ❤️
+                </button>
+
+
+                <p
+                    id="login-error"
+                    class="login-error"
+                >
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- START PAGE -->
+
+        <section id="start-page" class="page">
+
+            <div class="card">
+
+                <img
+                    src="images/cover.jpg"
+                    alt="Our Photo"
+                    class="main-image"
+                >
+
+
+                <h1>
+                    Happy Birthday, My Love ❤️
+                </h1>
+
+
+                <p>
+
+                    Today is not just your birthday...
+
+                    It's a special day because the most special person
+                    in my life was born on it.
+
+                    I prepared a little surprise for you 🎂❤️
+
+                </p>
+
+
+                <button
+                    id="start-btn"
+                    class="main-btn"
+                >
+
+                    START ❤️
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- QUIZ PAGE -->
+
+        <section id="quiz-page" class="page">
+
+            <div class="card">
+
+
+                <div class="question-number">
+
+                    Question
+
+                    <span id="question-number">
+                        1
+                    </span>
+
+                    / 6
+
+                </div>
+
+
+                <h2 id="question-text">
+                    Question goes here
+                </h2>
+
+
+                <div class="answers">
+
+
+                    <button
+                        id="answer-one"
+                        class="answer-btn"
+                    >
+
+                        Answer One
+
+                    </button>
+
+
+                    <button
+                        id="answer-two"
+                        class="answer-btn"
+                    >
+
+                        Answer Two
+
+                    </button>
+
+                </div>
+
+
+
+                <!-- CORRECT ANSWER -->
+
+                <div
+                    id="correct-message"
+                    class="correct-message"
+                >
+
+
+                    <img
+                        id="correct-image"
+                        class="question-image"
+                        src=""
+                        alt="Beautiful Memory"
+                    >
+
+
+                    <p id="correct-text">
+                        Correct ❤️
+                    </p>
+
+
+                    <button
+                        id="next-btn"
+                        class="main-btn"
+                    >
+
+                        Next Question ❤️
+
+                    </button>
+
+                </div>
+
+
+
+                <!-- WRONG ANSWER -->
+
+                <div
+                    id="wrong-message"
+                    class="wrong-message"
+                >
+
+
+                    <p id="wrong-text">
+                        Wrong Answer 😭😂
+                    </p>
+
+
+                    <button
+                        id="try-again-btn"
+                        class="continue-btn"
+                    >
+
+                        Try Again ❤️
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- FINAL PAGE -->
+
+        <section id="final-page" class="page">
+
+
+            <div class="card">
+
+
+                <img
+                    src="images/final.jpg"
+                    alt="Final Photo"
+                    class="main-image"
+                >
+
+
+                <h1>
+                    You Made It! 🎉❤️
+                </h1>
+
+
+                <p>
+
+                    Happy Birthday to the most beautiful
+                    person in my life ❤️
+
+                    I hope your day is as beautiful
+                    and special as you are.
+
+                    Thank you for being in my life.
+
+                    I love you more than words can ever explain ❤️🎂
+
+                </p>
+
+
+                <div class="heart">
+                    ❤️
+                </div>
+
+
+                <h2>
+                    I Love You Forever ❤️
+                </h2>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        Made by Abdelrhman Waleed 
+
+    </footer>
+
+
+
+    <!-- MAIN SONG -->
+
+    <audio
+        id="birthday-song"
+        src="audio/song.mp3"
+    >
+    </audio>
+
+
+
+    <!-- CLAP SOUND -->
+
+    <audio
+        id="clap-sound"
+        src="audio/clap.mp3"
+    >
+    </audio>
+
+
+
+    <!-- CONFETTI LIBRARY -->
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
